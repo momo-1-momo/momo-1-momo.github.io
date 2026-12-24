@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>실속 생활 노트</title>
+    <link>https://momo-1-momo.github.io/</link>
+    <description>직접 써보고 따져본 생활 금융·카드 혜택과 일상을 편하게 만드는 AI 활용법, 여행기를 차곡차곡 기록합니다. 복잡한 조건은 쉽게 풀고, 실제로 도움 되는 정보만 깔끔하게 나눌게요.</description>
+    <language>ko</language>
+    <lastBuildDate>Fri, 25 Dec 2026 00:00:00 +0900</lastBuildDate>
+    <atom:link href="https://momo-1-momo.github.io/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>후쿠오카 2박 3일 실속 여행 코스 정리: 하카타·텐진·다자이후 장단점과 교통 꿀팁</title>
+      <link>https://momo-1-momo.github.io/posts/fukuoka-travel-guide.html</link>
+      <guid isPermaLink="true">https://momo-1-momo.github.io/posts/fukuoka-travel-guide.html</guid>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 +0900</pubDate>
+      <category>여행기</category>
+      <description>2026년 12월 공식 정보 기준으로 정리한 후쿠오카 2박 3일 실속 여행 가이드. 하카타·텐진·다자이후 추천 동선, 공항 지하철 260엔·5~11분, 지하철 1일권·패밀리 승차권·니시테츠/패스 비교, 숙소 위치 장단점과 주의사항을 담았습니다.</description>
+    </item>
+    <item>
+      <title>2026년 12월 도쿄 3박 4일 가족 여행기: 하마마쓰초·산리오 퓨로랜드·신주쿠 실전 꿀팁</title>
+      <link>https://momo-1-momo.github.io/posts/tokyo-travel-guide.html</link>
+      <guid isPermaLink="true">https://momo-1-momo.github.io/posts/tokyo-travel-guide.html</guid>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 +0900</pubDate>
+      <category>여행기</category>
+      <description>2026년 12월 13일~16일 어른 2명·아이 3명 가족 5인이 다녀온 도쿄 3박 4일 여행기. 제주항공 인천↔나리타 T3(09:40 도착), 호텔 마이스테이즈 프리미어 하마마쓰초 기준 1~4일차 동선과 돈카츠 아오키·지브리 대시계(공연 시각)·산리오 퓨로랜드·신주쿠 방문 후기, 실전 꿀팁을 정리했습니다.</description>
+    </item>
+    <item>
+      <title>2026 한국 AI 비서 3종 솔직 장단점 비교: 피클 vs 메타 뮤즈 vs 네이버 버드</title>
+      <link>https://momo-1-momo.github.io/posts/ai-assistant-comparison-2026.html</link>
+      <guid isPermaLink="true">https://momo-1-momo.github.io/posts/ai-assistant-comparison-2026.html</guid>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 +0900</pubDate>
+      <category>AI 활용</category>
+      <description>2026년 12월 국내에서 쓸 수 있는 한국어 AI 비서 3종(피클, 메타 뮤즈, 네이버 버드)의 출시 시점·무료 정책·연동 서비스·보안·솔직한 단점을 비교표로 정리했습니다.</description>
+    </item>
+    <item>
+      <title>쿠팡 와우 멤버십(월 7,890원) 무료·할인 활용법 솔직 장단점 정리</title>
+      <link>https://momo-1-momo.github.io/posts/coupang-wow-free-guide.html</link>
+      <guid isPermaLink="true">https://momo-1-momo.github.io/posts/coupang-wow-free-guide.html</guid>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 +0900</pubDate>
+      <category>생활 금융</category>
+      <description>쿠팡 와우 멤버십 월 7,890원을 아끼는 방법을 2026년 12월 기준으로 정리했습니다. 통신사 결합 여부 팩트 체크부터 30일 무료체험, 카드 할인, 캐시백 이벤트까지 장단점을 솔직하게 비교합니다.</description>
+    </item>
+    <item>
+      <title>2026 고피킹률·무실적 신용카드 솔직 장단점 비교 (+네이버페이 카드)</title>
+      <link>https://momo-1-momo.github.io/posts/high-picking-credit-cards.html</link>
+      <guid isPermaLink="true">https://momo-1-momo.github.io/posts/high-picking-credit-cards.html</guid>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 +0900</pubDate>
+      <category>카드 혜택</category>
+      <description>2026년 12월 기준 고피킹률·무실적 신용카드 5종과 네이버페이 카드 4종의 혜택·전월 실적·연회비를 한눈에 비교하고 솔직한 장단점과 추천 대상을 정리했습니다.</description>
+    </item>
+    <item>
+      <title>[AI 비서 추천] 피클(Pickle) 앱 솔직 장단점과 활용법 총정리 (+초대 링크)</title>
+      <link>https://momo-1-momo.github.io/posts/pickle-ai-review.html</link>
+      <guid isPermaLink="true">https://momo-1-momo.github.io/posts/pickle-ai-review.html</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 +0900</pubDate>
+      <category>AI 비서</category>
+      <description>AI 비서 앱 피클(Pickle)을 직접 써보며 느낀 장점과 아쉬운 점, 추천 활용법, 그리고 초대 링크로 가입할 때 받을 수 있는 전체 초기화 티켓 혜택까지 솔직하게 정리했습니다.</description>
+    </item>
+  </channel>
+</rss>
