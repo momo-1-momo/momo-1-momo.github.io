@@ -5,8 +5,16 @@
     <link>https://momo-1-momo.github.io/</link>
     <description>직접 써보고 따져본 생활 금융·카드 혜택과 일상을 편하게 만드는 AI 활용법, 여행기를 차곡차곡 기록합니다. 복잡한 조건은 쉽게 풀고, 실제로 도움 되는 정보만 깔끔하게 나눌게요.</description>
     <language>ko</language>
-    <lastBuildDate>Fri, 25 Dec 2026 00:00:00 +0900</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 00:00:00 +0900</lastBuildDate>
     <atom:link href="https://momo-1-momo.github.io/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>2026 직장인·자영업자 AI 비서 업무 자동화 실전 가이드: 이메일·일정·자료조사·가계부·블로그 워크플로와 도구별 한계 비교</title>
+      <link>https://momo-1-momo.github.io/posts/ai-workflow-automation-guide-2026.html</link>
+      <guid isPermaLink="true">https://momo-1-momo.github.io/posts/ai-workflow-automation-guide-2026.html</guid>
+      <pubDate>Sat, 26 Dec 2026 00:00:00 +0900</pubDate>
+      <category>AI 활용</category>
+      <description>2026년 12월 26일 기준 ChatGPT·Claude·Gemini와 피클·메타 뮤즈·네이버 버드·모두의 AI의 요금·한도·보안을 비교하고, 이메일·일정·자료조사·가계부·블로그 업무별 실전 워크플로와 프롬프트 인젝션·개인정보 주의사항을 정리했습니다.</description>
+    </item>
     <item>
       <title>2026 연말정산 연금저축·IRP·ISA 절세 총정리: 12월 31일 마감 전 납입 한도와 세액공제 비교</title>
       <link>https://momo-1-momo.github.io/posts/year-end-tax-pension-irp-isa-2026.html</link>
